@@ -19,5 +19,8 @@ public class university {
         System.out.println("College: " + College);
         A.close();
 
+
+        
+
     }
 }
