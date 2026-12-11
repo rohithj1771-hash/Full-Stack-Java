@@ -1,4 +1,4 @@
-public class laregest {
+public class largest {
     public static void main(String args[]){
         int a=34;
         int b=27;
